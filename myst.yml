@@ -11,8 +11,9 @@ project:
   toc:
     - file: content/apropos.md
     - file: content/portfolio.md
-    - file: content/rapport_final.md
     - file: content/notebookmaitre.ipynb
+    - file: content/rapport_final.md
+    - file: content/README.md
     
 site:
   template: book-theme
