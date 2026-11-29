@@ -56,6 +56,10 @@ Enfin, les données sont harmonisées dans le système de coordonnées EPSG:2056
 
 ###  3 Résultats
 
+![Carte des itinéraires](./img/carte_itineraires_predits.png)
+
+*Figure 1 : Carte final des itinéraires prédits avec le modèle.*
+
 ####  Performances du modèle et analyse des erreurs
 
 Le modèle de régression logistique ordinale est évalué sur un jeu de test composé de 114 itinéraires. Il obtient une accuracy de **51,8 %**, avec 59 prédictions correctes contre 55 incorrectes. Le F1-score macro de **0,22** révèle toutefois des performances limitées lorsque les cinq classes de difficulté sont considérées de manière équivalente. Le Kappa pondéré de **0,30** indique également un accord limité entre les cotations officielles et les prédictions, en tenant compte de l'ordre des catégories.
