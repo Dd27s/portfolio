@@ -52,13 +52,16 @@ Les itinéraires de ski de randonnée sont ensuite sélectionnés sur la base de
 
 Enfin, les données sont harmonisées dans le système de coordonnées EPSG:2056 et préparées pour l'extraction des variables topographiques et la construction du tableau d'analyse.
 
-**Figure 1 –** Schéma de la chaîne de pré-traitement : données sources → extraction du Valais → sélection des itinéraires → découpage du MNT → calcul du raster de pente → extraction des variables topographiques.
+![Géotraitement](./img/geotraitement.jpg)
+
+*Figure 1 : Chaîne de prétraitement utilisée pour la création de la carte.*
+
 
 ###  3 Résultats
 
 ![Carte des itinéraires](./img/carte_itineraires_predits.png)
 
-*Figure 1 : Carte final des itinéraires prédits avec le modèle.*
+*Figure 2 : Carte final des itinéraires prédits avec le modèle.*
 
 ####  Performances du modèle et analyse des erreurs
 
