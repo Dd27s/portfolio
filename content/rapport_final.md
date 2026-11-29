@@ -1,5 +1,5 @@
 
-# Rapport Final
+# Rapport final
 
 ## Modélisation prédictive de la difficulté des itinéraires de ski de randonnée dans le canton du Valais
 
