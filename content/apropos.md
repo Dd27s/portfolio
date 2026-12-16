@@ -1,6 +1,6 @@
 # À propos de moi,
 
-```{image} ./img/IMG_0849.PNG
+```{image} ./img/ma_photo.PNG
 :alt: Photo de profil
 :class: bg-primary mb-1
 :width: 200px
