@@ -1,5 +1,5 @@
 ## README
-### Données utilisées pour la réalisation du projet
+### 1. Données utilisées pour la réalisation du projet
 | Donnée / Couche | Source / Fournisseur | Lien de téléchargement / Accès | Licence | Date de téléchargement | Résolution / Format |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **MNT25 (Modèle Numérique de Terrain)** | Office fédéral de topographie (swisstopo) | [swisstopo](https://www.swisstopo.admin.ch) | Open Government Data (OGD) | Octobre 2025 | Raster – 25 m |
@@ -8,9 +8,9 @@
 | **Relief léger** | Office fédéral de topographie (swisstopo) | Flux WMTS swisstopo | Données publiques | Octobre 2025 | Service cartographique WMTS |
 | **Itinéraires de ski / randonnée** | swisstopo / SwissTLM3D ou portails spécialisés | [swisstopo](https://www.swisstopo.admin.ch/fr/sports-de-neige-theme) | Données publique | Octobre 2025 | Vecteur – Lignes |.
 
-### Reproductibilité de l’analyse et réalisation de la carte
+### 2.Reproductibilité de l’analyse et réalisation de la carte
 
-**1. Création des fichiers nécessaires à la reproductibilité**
+** Création des fichiers nécessaires à la reproductibilité**
 
 - Création du notebook maître et du fichier `requirements.txt` afin de garantir la reproductibilité de l’analyse.
 
@@ -18,7 +18,7 @@
 
 - Suivre les étapes du notebook maître afin de transformer les données brutes, de construire et d’entraîner le modèle, puis d’effectuer les prédictions nécessaires à la réalisation de la carte.
 
-**3. Réalisation de la carte dans QGIS**
+**Réalisation de la carte dans QGIS**
 
 - Créer un nouveau projet QGIS et y ajouter les couches modifiées, qui serviront de base à la réalisation de la carte.
 - Ajouter la couche `Result_itineraires_valais`.
@@ -33,7 +33,7 @@
   - Le nom de l’auteur ;
   - La date de réalisation.
 
-**4. Archivage et publication du projet**
+**Archivage et publication du projet**
 
 - Regrouper l’ensemble des données et des fichiers utilisés dans un dossier unique.
 - Empaqueter le projet complet au format ZIP et le mettre à disposition via un lien OneDrive.
