@@ -10,15 +10,15 @@
 
 ### 2.Reproductibilité de l’analyse et réalisation de la carte
 
-**Création des fichiers nécessaires à la reproductibilité**
+####**Création des fichiers nécessaires à la reproductibilité**
 
 - Création du notebook maître et du fichier `requirements.txt` afin de garantir la reproductibilité de l’analyse.
 
-**Traitement des données et modélisation**
+####**Traitement des données et modélisation**
 
 - Suivre les étapes du notebook maître afin de transformer les données brutes, de construire et d’entraîner le modèle, puis d’effectuer les prédictions nécessaires à la réalisation de la carte.
 
-**Réalisation de la carte dans QGIS**
+####**Réalisation de la carte dans QGIS**
 
 - Créer un nouveau projet QGIS et y ajouter les couches modifiées, qui serviront de base à la réalisation de la carte.
 - Ajouter la couche `Result_itineraires_valais`.
@@ -33,7 +33,7 @@
   - Le nom de l’auteur ;
   - La date de réalisation.
 
-**Archivage et publication du projet**
+####**Archivage et publication du projet**
 
 - Regrouper l’ensemble des données et des fichiers utilisés dans un dossier unique.
 - Empaqueter le projet complet au format ZIP et le mettre à disposition via un lien OneDrive.
