@@ -10,11 +10,11 @@
 
 ### 2.Reproductibilité de l’analyse et réalisation de la carte
 
-** Création des fichiers nécessaires à la reproductibilité**
+**Création des fichiers nécessaires à la reproductibilité**
 
 - Création du notebook maître et du fichier `requirements.txt` afin de garantir la reproductibilité de l’analyse.
 
-**2. Traitement des données et modélisation**
+**Traitement des données et modélisation**
 
 - Suivre les étapes du notebook maître afin de transformer les données brutes, de construire et d’entraîner le modèle, puis d’effectuer les prédictions nécessaires à la réalisation de la carte.
 
